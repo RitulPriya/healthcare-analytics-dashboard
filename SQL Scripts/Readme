@@ -1,1 +1,37 @@
+**SQL KPI Calculations – Hospital Operations & Patient Analytics**
 
+This folder contains the SQL scripts used to calculate, validate, and verify key hospital performance KPIs for the Hospital Operations & Patient Analytics System project.
+
+These KPIs form the analytical foundation of the Tableau dashboard and operational insights.
+
+---
+
+**Tools Used**
+- **MySQL** – For data querying, validation, and KPI computation
+
+---
+
+**Key Objectives of These Scripts**
+
+The SQL scripts in this folder are used to:
+
+- Validate cleaned and processed hospital data  
+- Perform aggregations and business calculations  
+- Measure hospital operational efficiency  
+- Track patient flow, treatment performance, and revenue metrics  
+- Support Tableau dashboard visualization with accurate KPI values  
+
+**Usage**
+
+1. Import the processed CSV files into MySQL  
+2. Execute the SQL scripts on the processed tables  
+3. Validate KPI outputs  
+4. Cross-check results with Tableau dashboard metrics  
+
+---
+
+**Disclaimer**
+
+These SQL scripts are written strictly for educational and portfolio demonstration purposes only and are based on publicly available Kaggle data that has been modified and scaled for learning. These scripts do not operate on real patient data.
+
+---
