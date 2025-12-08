@@ -27,6 +27,7 @@ Billing_new.csv               → 987 records
 3. Non-essential columns that did not contribute to meaningful analysis were removed during the data cleaning           process.
 4. A new derived column `discharge_date` was added in the Appointment table only for patients with `status =           'Completed'`.
 5. Date columns were standardized and corrected to maintain format consistency across all datasets.
+6. Some column names were renamed to shorter, more meaningful labels to improve clarity and usability.
 
 ---
 
@@ -34,7 +35,19 @@ Billing_new.csv               → 987 records
 
 1. Total Patients
 2. Total Appointments
-3. 
+3. Average Length of Stay
+4. Monthly Admission Trend
+5. Pateints per Department
+6. Revenue by Department
+7. Revenue by Treatment Type
+8. Average BMI of patients
+9. Parent VS Non Parent
+10. Average Revenue Per Patient
+11. Unique patients per doctor
+12. Revisited patient %
+13. Status breakdown
+14. Smoker Vs Non Smoker
+15. Patients by Region
 
 ---
 
